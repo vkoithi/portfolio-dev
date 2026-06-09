@@ -1,0 +1,35 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --principal-red: #E3646E;
+    --principal-purple: #BB72E9;
+    --principal-blue: #3996DB;
+    --principal-green: #82BC4F;
+    --principal-yellow: #EABD5F;
+    --base-gray-100: #E2E4E9;
+    --base-gray-200: #C0C4CE;
+    --base-gray-300: #878EA1;
+    --base-gray-400:#292C34;
+    --base-gray-500:#16181D;
+    --base-gray-600:#0D0E11;
+    --font-title-lg: bold 56px/120% 'Asap', sans-serif;
+    --font-title-md: bold 24px/120% 'Asap', sans-serif;
+    --font-title-sm: bold 16px/120% 'Asap', sans-serif;
+    --font-subtitle: normal 20px/120% 'Inconsolata', monospace;
+    --font-text-md: normal 16px/140% 'Maven Pro', sans-serif;
+    --font-text-sm: normal 14px/140% 'Maven Pro', sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 80px;
+    background-image: url(../assets/image/Background_Intro.png);
+    background-repeat: no-repeat;
+    background-size: auto;
+}

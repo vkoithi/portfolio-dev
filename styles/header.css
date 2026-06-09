@@ -1,0 +1,79 @@
+header {
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.caixa-perfil {
+   position: relative;
+   display: inline-block;
+   margin: auto; 
+}
+
+#perfil {
+    width: 96px;
+    height: 96px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid var(--principal-red);
+    padding: 2px;
+    margin: 56px;
+}
+
+#icone-codigo {
+    position: absolute;
+    bottom: 58px;
+    right: 55px;
+    width: 30px;
+    height: 30px;
+}
+
+#nome {
+    color: var(--principal-red);
+}
+
+#apresentacao {
+    color: var(--base-gray-200);
+    font: var(--font-subtitle)
+}
+
+h1 {
+    font: var(--font-title-lg);
+    color: var(--base-gray-100);
+}
+
+header p:nth-of-type(2) {
+    font: var(--font-text-sm);
+    color: var(--base-gray-300);
+}
+
+#tecnologia {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    margin: 94px 94px;
+    flex-wrap: wrap;
+}
+
+#tecnologia figure {
+    background-color: var(--base-gray-400);
+    padding: 10px 24px;
+    border-radius: 50px;
+}
+
+#tecnologia figcaption {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--base-gray-200);
+    margin: 0;
+}
+
+#tecnologia figure:nth-child(1) svg { color: var(--base-gray-200); } 
+#tecnologia figure:nth-child(2) svg { color: var(--principal-red); }   
+#tecnologia figure:nth-child(3) svg { color: var(--principal-blue); }  
+#tecnologia figure:nth-child(4) svg { color: var(--principal-yellow); } 
+#tecnologia figure:nth-child(5) svg { color: var(--principal-blue); }  
+#tecnologia figure:nth-child(6) svg { color: var(--principal-green); }
