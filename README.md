@@ -35,4 +35,4 @@ Portfólio pessoal estático desenvolvido em HTML e CSS. O projeto apresenta um 
 - Seção de contato com links para LinkedIn, Instagram, GitHub e e-mail
 
 ## 💻 Projeto
-- [Acesse o projeto finalizado, online.](https://vkoithi.github.io/portal-noticia/)
+- [Acesse o projeto finalizado, online.](https://vkoithi.github.io/portfolio-dev/)
