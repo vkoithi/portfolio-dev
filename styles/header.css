@@ -1,9 +1,15 @@
 header {
-    margin: auto;
     display: flex;
     flex-direction: column;
     align-items: center;
     text-align: center;
+    width: 100%; 
+    padding: 56px 24px 0 24px; 
+    object-fit: cover;
+    background-image: url("../assets/image/Background_Intro.png");
+    background-repeat: no-repeat;
+    background-position: center top;
+    background-size: 100% auto;
 }
 
 .caixa-perfil {
@@ -47,14 +53,20 @@ h1 {
 header p:nth-of-type(2) {
     font: var(--font-text-sm);
     color: var(--base-gray-300);
+    padding-top: 20px;
+    max-width: 750px;
+    width: 100%;
 }
 
 #tecnologia {
     display: flex;
     gap: 16px;
     justify-content: center;
-    margin: 94px 94px;
+    margin-top: 80px;
+    margin-bottom: 94px;
     flex-wrap: wrap;
+    max-width: 1200px;
+    width: 100%;
 }
 
 #tecnologia figure {
@@ -71,9 +83,38 @@ header p:nth-of-type(2) {
     margin: 0;
 }
 
-#tecnologia figure:nth-child(1) svg { color: var(--base-gray-200); } 
-#tecnologia figure:nth-child(2) svg { color: var(--principal-red); }   
-#tecnologia figure:nth-child(3) svg { color: var(--principal-blue); }  
-#tecnologia figure:nth-child(4) svg { color: var(--principal-yellow); } 
-#tecnologia figure:nth-child(5) svg { color: var(--principal-blue); }  
-#tecnologia figure:nth-child(6) svg { color: var(--principal-green); }
+#tecnologia figure img {
+    width: 25px;
+    height: 25px;
+    object-fit: contain;
+    position: relative;
+    left: -24px;
+}        
+
+#tecnologia figure figcaption {
+    overflow: hidden; 
+}
+
+#tecnologia figure:nth-child(1) img { 
+    filter: drop-shadow(24px 0 0 var(--base-gray-200)); 
+} 
+
+#tecnologia figure:nth-child(2) img { 
+    filter: drop-shadow(24px 0 0 var(--principal-red)); 
+}   
+
+#tecnologia figure:nth-child(3) img { 
+    filter: drop-shadow(24px 0 0 var(--principal-blue)); 
+}  
+
+#tecnologia figure:nth-child(4) img { 
+    filter: drop-shadow(24px 0 0 var(--principal-yellow)); 
+} 
+
+#tecnologia figure:nth-child(5) img { 
+    filter: drop-shadow(24px 0 0 var(--principal-blue)); 
+}
+
+#tecnologia figure:nth-child(6) img { 
+    filter: drop-shadow(24px 0 0 var(--principal-green)); 
+}
